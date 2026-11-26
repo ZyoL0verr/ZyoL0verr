@@ -66,7 +66,7 @@ A game project inspired by dark fantasy, following a warrior facing a mysterious
 
 ---
 
-## 🛠️ `TOOLS`
+##  `TOOLS`
 
 <div align="center">
 
